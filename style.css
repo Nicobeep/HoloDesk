@@ -1,0 +1,83 @@
+*{box-sizing:border-box}body{margin:0;background:#0c1015;color:#dbe8e9;font:15px system-ui}main{max-width:760px;margin:auto;padding:18px}h1{color:#78e8ca;letter-spacing:4px;margin:0}small,p{color:#91a5ad}button,select{font:inherit;background:#19252c;color:#cde7e3;border:1px solid #35464d;border-radius:9px;padding:10px;cursor:pointer}button.active{border-color:#78e8ca;color:#78e8ca}#screen{position:relative;background:#000;display:grid;place-items:center;aspect-ratio:22/15;margin:18px 0;overflow:hidden;border-radius:10px}canvas,iframe{width:100%;height:100%;border:0;touch-action:none}#library{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}#library button{min-height:55px}#controls{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}label{display:flex;justify-content:space-between;margin:12px 0}input{accent-color:#78e8ca}.present header,.present #panel{display:none}.present #screen{position:fixed;inset:0;margin:0;border-radius:0;aspect-ratio:auto}.present canvas,.present iframe{width:min(100vw,146.666vh);height:min(100vh,68.18vw)}#exit{position:absolute;right:8px;top:8px;font-size:11px;opacity:.65}[hidden]{display:none!important}
+
+#controls:has(.aqstats){display:block} .aqstats,.aqactions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin:12px 0}.aqstats b{display:block;font-size:24px;color:#78e8ca;font-weight:400}.aqjournal{white-space:pre-wrap;color:#91a5ad;font:13px system-ui}.aqsettings label{align-items:center}#controls details{margin:14px 0;border-top:1px solid #304047;padding-top:10px}
+#controls:has(.weather-panel){display:block}.weather-panel{width:100%}.weather-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.weather-panel label{align-items:center;gap:10px}.weather-panel input[type=text]{width:55%;background:#19252c;color:#dbe8e9;border:1px solid #35464d;padding:8px;border-radius:8px}.weather-panel input[type=range]{width:45%}.weather-panel summary{cursor:pointer}
+/* V2.6 shared preview-style shell */
+body{font-size:13px;background:#0c1015}main{max-width:700px;background:#10161b;border-radius:16px;margin:16px auto;padding:16px}header{display:none}#gadgethead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}#eyebrow{letter-spacing:2px}#name{font-size:23px;font-weight:600;margin:5px 0 0}#gear{font-size:20px}#screen{margin:0 0 10px;border-radius:12px}#controls{display:block;margin:0}button,select{background:#19242b;border-color:#304047;color:#dce8eb;padding:11px}button.active{background:#173b32;border-color:#78e8ca;color:#78e8ca}.quick-actions,.aqactions,.weather-actions{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.quick-actions button,.aqactions button,.weather-actions button{min-height:44px;overflow-wrap:anywhere}.quick-actions:has(>button:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}.clock-palette{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}.clock-palette button{width:33px;height:33px;padding:0;border:3px solid #10161b;border-radius:50%}.clock-palette button.active{outline:2px solid #91a5ad}.aqstats{margin:20px 0;color:#91a5ad}.aqstats b{font-size:23px;margin-bottom:4px}.aqhint,.gadget-hint,.weather-status{display:block;color:#91a5ad;margin:10px 0}.section-heading{border-top:1px solid #29363d;padding-top:16px}.section-heading small{display:block;margin-top:5px}.action-icon{display:block;font-size:24px;margin-bottom:6px}#controls label,#panel>details label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0;padding:13px 0!important;border-bottom:1px solid #29363d}#controls input{max-width:48%}input[type=number]{background:#19242b;color:#dce8eb;border:1px solid #304047;padding:8px;width:70px;border-radius:7px}#controls details{border:1px solid #304047;border-radius:12px;padding:14px;margin-top:16px}#controls summary,summary{cursor:pointer;font-weight:600}#controls details button{margin-top:8px}#controls details label:last-of-type{margin-bottom:8px}#library{grid-template-columns:repeat(3,minmax(0,1fr))}.librarytitle{border-top:1px solid #29363d;padding-top:16px;font-size:14px;margin-top:22px}.present #gadgethead{display:none}.present main{margin:0;padding:0}.present #screen{z-index:10}.present #exit{opacity:.35}#status{font-size:12px} @media(max-width:720px){main{margin:0;border-radius:0}} 
+#controls:has(.aqstats),#controls:has(.weather-panel){display:block}#controls .weather-panel details{padding:14px}#controls .weather-panel .scenes button{min-height:66px}
+.pet-heading{display:flex;justify-content:space-between;align-items:center;margin:13px 0}.pet-name{font-size:18px}.pet-level{display:block;margin-top:4px}.pet-status{color:#78e8ca}.pet-needs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}.pet-needs small{display:flex;justify-content:space-between}.pet-track{height:5px;background:#29363d;border-radius:8px;overflow:hidden;margin:7px 0}.pet-track i{display:block;height:100%;background:#78e8ca;border-radius:8px}.pet-care{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:14px 0}.pet-care button{padding:12px 4px}.pet-journey{border:1px solid #304047;border-radius:12px;padding:14px}.pet-journal{white-space:pre-wrap;color:#91a5ad;font:12px system-ui;max-height:180px;overflow:auto}.pet-panel input[type=text]{background:#19242b;color:#dce8eb;border:1px solid #304047;padding:8px;border-radius:8px}
+/* V3.0: contextual companion activities */
+.pet-activity{background:#151e24;border:1px solid #304047;border-radius:12px;padding:14px;margin:12px 0}.pet-activity>small{display:block;margin-top:5px;line-height:1.5}.pet-activity .quick-actions:last-child,.pet-activity .pet-care:last-child{margin-bottom:0}.pet-journey p{font-size:12px;line-height:1.5;margin:10px 0 0}.pet-panel .gadget-hint{text-align:center}.pet-panel .pet-care button{min-height:48px}.pet-panel .pet-activity button{font-size:12px}body[data-gadget="4"] #gear{display:none}
+
+/* V3.1 navigation */
+#home .homeheader{display:block;margin-bottom:28px}#home h1{font-size:32px;letter-spacing:1px;margin:8px 0}#home h2,#devicepage h2{font-size:19px;font-weight:600}#library{gap:12px}#library button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;min-height:116px;padding:15px;border-radius:12px}#library button small{font-size:11px;line-height:1.4}#library .tileicon{font-size:26px;color:#78e8ca}#library button:hover{border-color:#78e8ca}#devices{width:100%;margin-top:12px}.topnav{margin-bottom:18px}.topnav button{color:#78e8ca;background:transparent;border:0;padding:8px 0}.present .topnav{display:none}#devicepage label{padding:12px 0;border-bottom:1px solid #29363d;align-items:center}@media(max-width:480px){#library{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V3.3: shared library and workspace visual language */
+:root{--surface:#10161b;--tile:#19242b;--edge:#304047;--accent:#78e8ca;--muted:#91a5ad}
+#home h1,#workspace #name,#devicepage h2{font-family:inherit;letter-spacing:1px;color:var(--accent);font-weight:600;text-shadow:none}
+#workspace #name{font-size:32px;margin:8px 0}#workspace #eyebrow,.homeheader small{font:inherit;font-size:11px;letter-spacing:1px;color:var(--muted)}
+#workspace #gadgethead{margin-bottom:24px;border:0;padding:0;gap:12px}
+#workspace #screen{border:1px solid var(--edge);border-radius:12px;box-shadow:none;margin-bottom:16px}
+#workspace button:not(.clock-palette button),#workspace select,#library button,#devices{background:var(--tile);border:1px solid var(--edge);border-radius:12px;color:#dce8eb}
+#workspace .topnav button{background:transparent;border:0;color:var(--accent);padding:8px 0}
+#workspace button.active:not(.clock-palette button),#workspace button.on,#workspace button[aria-pressed=true]{background:#173b32;border-color:var(--accent);color:var(--accent)}
+#workspace button:hover,#workspace button:focus-visible,#library button:focus-visible{border-color:var(--accent)}
+#workspace #controls details,#workspace .pet-activity,#workspace .pet-journey{background:var(--tile);border:1px solid var(--edge);border-radius:12px;padding:15px}
+#workspace summary{color:#dce8eb;font-weight:600}
+#workspace .quick-actions,#workspace .aqactions,#workspace .weather-actions,#workspace .pet-care{gap:12px}
+#workspace .action-icon{color:var(--accent)}
+#workspace .aqstats>*,#workspace .pet-needs>*{background:var(--tile);border:1px solid var(--edge);border-radius:12px;padding:12px}
+#workspace .aqstats b,#workspace .pet-status{color:var(--accent);text-shadow:none}
+#workspace #present{width:100%;margin-top:12px}
+.present #workspace #screen{border:0;border-radius:0;margin:0}
+@media(max-width:480px){#workspace #name{font-size:26px}#workspace .quick-actions,#workspace .aqactions,#workspace .weather-actions,#workspace .pet-care{gap:7px}#workspace .aqstats>*,#workspace .pet-needs>*{padding:8px}}
+/* V3.4 compact workspaces */
+main:has(#workspace:not([hidden])){max-width:1040px;padding:12px 16px;margin:8px auto}
+#workspace .topnav{margin:0}#workspace .topnav button{padding:4px 0;font-size:12px}#workspace #gadgethead{margin:4px 0 10px}#workspace #name{font-size:23px;margin:2px 0}#workspace #gear{padding:5px 10px;font-size:17px}
+#workspace #screen{margin:0 0 8px;min-width:0;min-height:0}#workspace #panel{min-width:0}#workspace #controls button,#workspace #present{padding:7px 9px;min-height:34px;font-size:12px;border-radius:9px}
+#workspace .quick-actions,#workspace .aqactions,#workspace .weather-actions,#workspace .pet-care{gap:6px;margin:7px 0}#workspace .action-icon{font-size:18px;margin-bottom:2px}#workspace #controls .weather-panel .scenes button{min-height:40px}
+#workspace .aqstats,#workspace .pet-needs{gap:6px;margin:7px 0}#workspace .aqstats>*,#workspace .pet-needs>*{padding:6px 8px;border-radius:8px}#workspace .aqstats b{font-size:19px;margin:0}
+#workspace .pet-heading,#workspace .aqhint,#workspace .gadget-hint,#workspace .weather-status{margin:5px 0}#workspace .pet-track{margin:4px 0}#workspace .pet-name{font-size:16px}
+#workspace #controls details,#workspace .pet-activity,#workspace .pet-journey{padding:8px 10px;margin:6px 0;border-radius:9px}#workspace #controls details button{margin-top:4px}#workspace #controls label{padding:6px 0!important}#workspace .section-heading{padding-top:7px}#workspace .section-heading small{margin-top:2px}#workspace .clock-palette{gap:8px;margin:7px 0}#workspace .clock-palette button{width:27px;height:27px}#workspace #present{margin-top:6px}#workspace .pet-journey p{margin:4px 0}#workspace .pet-panel .pet-care button{min-height:34px}
+@media(min-width:800px){#workspace{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:16px;align-items:start}#workspace .topnav,#workspace #gadgethead{grid-column:1/-1}#workspace #screen{grid-column:1;position:sticky;top:10px}#workspace #panel{grid-column:2}body[data-gadget="6"] #workspace #screen{aspect-ratio:auto;height:min(75vh,680px)}}
+@media(max-width:799px){main:has(#workspace:not([hidden])){margin:0;padding:8px 12px}#workspace #screen{width:min(100%, calc(54dvh * 22 / 15));margin-inline:auto}body[data-gadget="6"] #workspace #screen{width:100%;height:65dvh;aspect-ratio:auto}}
+.present #workspace{display:block}.present #workspace #screen{position:fixed;inset:0;width:100%;height:100%;margin:0;aspect-ratio:auto}.present main:has(#workspace:not([hidden])){padding:0;margin:0}
+
+/* V4.6 compact primary controls */
+body[data-gadget="0"] .aqactions{grid-template-columns:repeat(2,minmax(0,1fr))} body[data-gadget="4"] .pet-journey{border:0!important;background:transparent!important;padding:0!important} #workspace #present{min-height:42px;background:#173b32;border-color:#78e8ca;color:#78e8ca} #workspace #controls details summary{cursor:pointer} #library button{min-height:90px;padding:12px;gap:5px} #home .homeheader{margin-bottom:16px} @media(max-width:480px){#library button{min-height:82px;padding:10px} #library .tileicon{font-size:22px}}
+
+/* Text-only library navigation */
+#workspace #back,#devicepage #deviceback{appearance:none;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:4px 0;color:inherit}#workspace #back:focus-visible,#devicepage #deviceback:focus-visible{outline:2px solid #78e8ca;outline-offset:4px}
+
+/* V4.9.2: vertical workspaces for gadgets 8–12 */
+@media(min-width:800px){
+body:not(.present)[data-gadget="1"] #workspace,body:not(.present)[data-gadget="7"] #workspace,body:not(.present)[data-gadget="8"] #workspace,body:not(.present)[data-gadget="9"] #workspace,body:not(.present)[data-gadget="10"] #workspace,body:not(.present)[data-gadget="11"] #workspace{display:block;max-width:660px;margin-inline:auto}
+body:not(.present)[data-gadget="1"] #workspace #screen,body:not(.present)[data-gadget="7"] #workspace #screen,body:not(.present)[data-gadget="8"] #workspace #screen,body:not(.present)[data-gadget="9"] #workspace #screen,body:not(.present)[data-gadget="10"] #workspace #screen,body:not(.present)[data-gadget="11"] #workspace #screen{position:relative;top:auto;width:100%;margin-inline:auto}
+body:not(.present)[data-gadget="1"] #workspace #panel,body:not(.present)[data-gadget="7"] #workspace #panel,body:not(.present)[data-gadget="8"] #workspace #panel,body:not(.present)[data-gadget="9"] #workspace #panel,body:not(.present)[data-gadget="10"] #workspace #panel,body:not(.present)[data-gadget="11"] #workspace #panel{width:100%;margin-inline:auto}
+}
+
+/* V4.9.3: cohesive gadget control deck */
+body:not(.present) #workspace{color:#e1e9ed}
+body:not(.present) #workspace #gadgethead{margin:8px 0 16px}
+body:not(.present) #workspace #name{font-family:inherit;font-size:32px;font-weight:600;letter-spacing:1px;color:var(--accent);text-shadow:none;margin:8px 0}
+body:not(.present) #workspace #screen{border:1px solid #34454b;border-radius:16px;box-shadow:0 8px 24px #0004;margin-bottom:12px}
+#workspace #panel{background:#141d23;border:1px solid #2b3941;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:12px}
+#workspace #controls{min-width:0;margin:0}
+#workspace #controls:empty{display:none}
+#workspace #controls>select{width:100%;min-width:0}
+#workspace #controls select{min-height:42px;padding:8px 12px;border-radius:9px;font-size:14px}
+#workspace #controls button:not(.clock-palette button){min-height:42px;font-size:13px;padding:8px 12px}
+#workspace #present{align-self:flex-end;width:auto;min-width:142px;min-height:42px;margin:0;padding:9px 18px;font-size:13px;font-weight:600;border-radius:10px;background:#20443b;border-color:#4c8e7d;color:#a3f3dc}
+#workspace #present::before{content:'⛶';margin-right:9px;font-size:16px}
+#workspace #controls>small,#workspace #controls>p{display:block;line-height:1.5;margin:0;color:#a5b6be}
+#workspace #controls>details{background:#19242b;border-color:#2b3941;margin:8px 0 0;padding:12px}
+#workspace #controls button:focus-visible,#workspace #controls select:focus-visible,#workspace #present:focus-visible{outline:2px solid #78e8ca;outline-offset:3px}
+#workspace #controls:has(>select){display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#workspace #controls:has(>select)>select{flex:1 1 180px;width:auto}
+#workspace #controls:has(>select)>button{flex:0 1 auto}
+#workspace #controls:has(>select)>:is(small,p,details,div,label){flex:1 0 100%;min-width:0}
+body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"],[data-gadget="11"]) #workspace #panel{flex-direction:row;align-items:flex-start;flex-wrap:wrap}
+body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"],[data-gadget="11"]) #workspace #controls{flex:1 1 280px}
+body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"],[data-gadget="11"]) #workspace #present{margin-left:auto;align-self:flex-start}
+@media(max-width:480px){#workspace #panel{padding:11px;gap:10px}#workspace #controls select{font-size:16px}#workspace #controls button:not(.clock-palette button),#workspace #present{min-height:44px}#workspace #present{min-width:132px}body[data-gadget="9"] #workspace #controls{flex-basis:140px}body[data-gadget="9"] #workspace #controls>select{flex-basis:120px}}
+.present #workspace #panel{display:none}

@@ -82,9 +82,10 @@ body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"]
 @media(max-width:480px){#workspace #panel{padding:11px;gap:10px}#workspace #controls select{font-size:16px}#workspace #controls button:not(.clock-palette button),#workspace #present{min-height:44px}#workspace #present{min-width:132px}body[data-gadget="9"] #workspace #controls{flex-basis:140px}body[data-gadget="9"] #workspace #controls>select{flex-basis:120px}}
 .present #workspace #panel{display:none}
 
-/* Anatomy: explicit centered canvas, independent of grid tracks. */
+/* Anatomy: explicit viewport overlay and aspect-preserving canvas. */
 body[data-gadget="6"] #workspace #screen{position:relative;display:block;container-type:size}
 body[data-gadget="6"] #workspace #screen canvas{position:absolute;left:50%;top:50%;width:min(100cqw,146.6666667cqh);height:auto;aspect-ratio:22/15;max-width:none;max-height:none;transform-origin:center;display:block}
-body.present[data-gadget="6"] #workspace #screen{position:fixed;inset:0;width:100%;height:100%;height:100dvh;margin:0;padding:0;border:0;border-radius:0;aspect-ratio:auto}
+body.present[data-gadget="6"]{background:#000;overflow:hidden}
+body.present[data-gadget="6"] #workspace #screen{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;aspect-ratio:auto!important;z-index:1000;background:#000}
 body[data-gadget="6"][data-quarter-turn="true"] #workspace #screen canvas{width:min(100cqh,146.6666667cqw)}
 body[data-gadget="6"] #workspace #exit{z-index:2}

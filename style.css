@@ -81,3 +81,10 @@ body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"]
 body:is([data-gadget="7"],[data-gadget="8"],[data-gadget="9"],[data-gadget="10"],[data-gadget="11"]) #workspace #present{margin-left:auto;align-self:flex-start}
 @media(max-width:480px){#workspace #panel{padding:11px;gap:10px}#workspace #controls select{font-size:16px}#workspace #controls button:not(.clock-palette button),#workspace #present{min-height:44px}#workspace #present{min-width:132px}body[data-gadget="9"] #workspace #controls{flex-basis:140px}body[data-gadget="9"] #workspace #controls>select{flex-basis:120px}}
 .present #workspace #panel{display:none}
+
+/* V4.9.14: anatomy display uses a centered, undistorted 440:300 canvas. */
+body[data-gadget="6"] #workspace #screen{display:flex;align-items:center;justify-content:center;container-type:size}
+body[data-gadget="6"] #workspace #screen canvas{flex:none;display:block;width:min(100cqw,calc(100cqh * 22 / 15));height:auto;aspect-ratio:22/15;object-fit:contain;transform-origin:center center}
+body.present[data-gadget="6"] #workspace #screen{position:fixed;inset:0;width:100%;height:100%;height:100dvh;margin:0;padding:0;border:0;border-radius:0;aspect-ratio:auto}
+body.present[data-gadget="6"] #workspace #screen canvas{position:absolute;left:0;right:0;top:0;bottom:0;margin:auto;width:min(100vw,calc(100vh * 22 / 15));width:min(100cqw,calc(100cqh * 22 / 15));height:auto;aspect-ratio:22/15}
+body.present[data-gadget="6"][data-quarter-turn="true"] #workspace #screen canvas{width:min(100cqh,calc(100cqw * 22 / 15))}

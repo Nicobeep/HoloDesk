@@ -1,41 +1,126 @@
-# HoloDesk V2.0 integration preview
-Extract the entire archive and double-click START_WINDOWS.bat (Python required), or run `python -m http.server 8000` in this folder and open http://localhost:8000. No npm install required.
+# HoloDesk
 
-This is a reconstructed integration build, not an exact export of every chat preview. Aquarium ecosystem, glowing clock, focus timer, six demo weather modes, synthesized sounds, Mochi care and local memory, four Universe modes, and schematic Anatomy are integrated. Earth uses bundled Natural Earth-derived geography, not NASA photography. The five unreviewed gadgets retain their earlier prototypes.
+**A personal holographic-style desktop display for everyday ambience, science and interactive exploration.**
 
-Known gaps: full ASMR fidelity, pet toy physics, complete holiday calendar/accessories, memory import, detailed dream logic, evolution animations, advanced black-hole/wormhole controls, live weather, and true 3D anatomy are not complete. Browser and hardware testing pending. JS syntax checked. No external runtime assets required for the reviewed gadgets. Local storage is browser-specific.
+![Version](https://img.shields.io/badge/version-4.9.19-36b894) ![Platform](https://img.shields.io/badge/platform-Web%20%2F%20PWA-blue) ![Dependencies](https://img.shields.io/badge/npm%20install-not%20required-brightgreen)
 
-## V2.6 UI fidelity
-Preview-inspired shared header, settings shortcut, quick action grids, clock swatches, focus statistics and weather scene icons. Existing canvas engines and storage keys retained. Browser and phone testing not performed.
+[Launch HoloDesk](https://nicobeep.github.io/HoloDesk/) · [Client Preview](https://nicobeep.github.io/HoloDesk/preview.html)
 
-## V2.8 HoloPet
-Updated the existing pet module and shared UI, preserving the existing local storage key. Bathing is inline with animated foam, floating poppable bubbles, timed rinse and finish sparkles. Petting is touch-only. Added companion stats, settings, evolution previews and memory import/export. Existing audio synthesis and autonomous simulation are simplified relative to the approved chat prototypes; full toy physics, detailed ASMR parity, holiday calendar and dream variety remain pending. Browser and mobile testing are pending.
+## Overview
 
-## V2.9 companion update
-Expanded toy selection and motion, rest/resume, automatic play, playfulness, food sound detail, personality actions, evolution visuals, favorite tracking, sleep posture and dream variety. Retains V2.8 bath and storage key. Browser and audio fidelity testing pending. Seasonal calendar and continuous purr/snore synthesis are not exact copies of the original previews.
+HoloDesk turns a browser-equipped display into an interactive collection of ambient gadgets, virtual ecosystems, clocks, scientific visualizations and mathematical simulations. Use it as a desk companion, a visual learning tool or a continuously rotating ambient display.
 
-## V3.0 companion UI
-Activity-specific controls appear only during feeding, playing or bathing. Technical tuning remains in the `settings` object in `gadgets/pet.js`; existing saved settings are retained. Personalization and memory backup remain accessible. Shared device settings and other gadgets are unchanged.
+The interface is optimized for a dark background and a nominal 11 × 7.5 cm display aspect ratio (440 × 300 logical canvas). HoloDesk can run on an ordinary screen or serve as the image source for a compatible reflective display. It does not generate true volumetric holograms by itself.
 
-## V3.1 navigation
-The library is the landing screen. Select a gadget to open its dedicated hash-routed workspace. Use Gadget library or browser Back to navigate. Device settings have their own screen. Gadget modules and storage keys are unchanged.
+## Gadget library
 
-## V3.2
-Restored mint-on-black cyber styling in individual gadget workspaces. Library navigation, controls and gadget engines retained. Standalone iframe content unchanged.
+The table also shows the fixed AutoCycle order.
 
-## V3.3
-Unified workspace styling with the gadget library. Gadget engines and routes unchanged.
+| # | Gadget | Experience | AutoCycle selection |
+|---:|---|---|---|
+| 1 | Aquarium | Animated aquatic ecosystem | Existing scene |
+| 2 | Clock | Minimal glowing clock | Existing scene |
+| 3 | Focus | Focus timer and statistics | Existing scene |
+| 4 | Weather | Sunny, cloudy, rain, snow, thunderstorm and clear night | Random scene |
+| 5 | Pet | Interactive virtual companion with care, play and local memory | Existing scene |
+| 6 | Universe | Solar system, black hole, wormhole observation/travel and Earth | Random scene |
+| 7 | Anatomy | Interactive tooth meshes with arch and tooth selectors | Random tooth |
+| 8 | Matrix | Animated digital rain | Existing scene |
+| 9 | Terrarium | Bonsai, rainforest, succulent garden and enchanted forest | Random garden |
+| 10 | Particles | Particle sphere, fluid flow, quantum wave and particle network | Random scene |
+| 11 | Audio | Circular spectrum, bars, waveform and pulse orb | Random visualization |
+| 12 | HoloLab | Interactive mathematics and physics simulations | Random scene |
 
-V3.7: HoloAnatomy includes 12 left-side tooth meshes with arch and tooth selectors; embedded offline geometry.
+## AutoCycle — v4.9.19
 
-## V4.1
-Removed Arcade from the library, automatic cycle, module imports and offline cache. Remaining gadgets are renumbered; old numeric bookmarks for Arcade, Particles and Audio may resolve differently.
+AutoCycle presents one scene from each gadget before advancing to the next gadget in the fixed sequence. It wraps from HoloLab back to Aquarium.
 
-## V4.5 — HoloLab
-Adds gadget 12 with falling sand, RK4 double pendulum, prime explorer, Conway's Game of Life and a BigInt pi spigot. Tap mathematical displays to change views. Prime and pi progress is checkpointed locally every 15 seconds, on mode changes, leaving the gadget and page hiding. Reset affects only the selected mode and asks before deleting mathematical progress. Computation runs only while the selected gadget is visible; no background catch-up. Safety limits: 5 million tested integers and 5,000 pi digits including the integer digit. Storage is browser/origin-specific and may be cleared or quota-limited. Sand and Life are fixed-rate simulations; the prime spiral is incrementally rasterized and trails are bounded. No new external dependencies. Existing 11 gadget modules are unchanged. Browser/device performance testing remains pending.
+- Choose **Off**, **30 seconds** or **2 minutes** in Device settings.
+- For gadgets with multiple registered scenes, one scene is selected randomly on entry.
+- When alternatives exist, the previous AutoCycle selection for that gadget is excluded from the next selection during the same page session.
+- A full uninterrupted rotation contains 12 gadget presentations, taking approximately 6 or 24 minutes at the two available intervals.
+- Manual gadget and scene controls remain available. Manual navigation can change the current position in the sequence.
 
-## V4.8 — compact controls
-Gadgets 1–6 use fewer primary controls and fixed technical defaults. Secondary preferences remain collapsed. Shared Display mode replaces duplicate buttons. Gadgets 7–12 are unchanged.
+The repeat-prevention history is held in memory and resets when the page reloads. Random selection is not a shuffle bag: it does not guarantee that every scene appears before an earlier scene returns.
 
-## V4.9
-Black hole: Kabadi MIT renderer, direct GPU ray integration. Wormhole: Pim Schreurs MIT Ellis model, procedural sky. Both use 330×225 WebGL and retain Canvas fallback. See gadget license files.
+## HoloLab
+
+Explore falling sand, a chaotic double pendulum, prime numbers, Conway's Game of Life, digits of π, the three-body problem and projected 4D geometry. Interact with the simulations using touch or pointer input. Prime and π computations support local checkpoints and bounded computation; progress is not computed in the background while the gadget is inactive.
+
+These are educational visualizations, not validated scientific or clinical analysis tools.
+
+## Getting started
+
+### Online
+
+Open [HoloDesk](https://nicobeep.github.io/HoloDesk/) in a modern browser. Select a gadget from the library, adjust its controls and choose **Display mode** for ambient viewing. Use Device settings to configure the shared display preferences.
+
+### Run locally
+
+Clone or download the repository and extract the files.
+
+```bash
+git clone https://github.com/Nicobeep/HoloDesk.git
+cd HoloDesk
+python -m http.server 8000
+```
+
+Open <http://localhost:8000>. On Windows, `START_WINDOWS.bat` provides a shortcut using the Python launcher (`py`). Python is needed only for this local server method; no npm installation or build step is required. Avoid opening `index.html` directly through a `file://` URL because JavaScript modules and service workers require an appropriate serving context.
+
+### Display hardware
+
+HoloDesk can be used with a phone, tablet, computer monitor or small HDMI display connected to a browser-capable device. A Pepper's ghost reflector can create a floating-image illusion with suitable screen placement and lighting. Use rotation, mirror and scale settings to align the image with the optical setup. Specialized light-field displays may require additional rendering or vendor integration; native support is not claimed.
+
+## Display preferences
+
+| Setting | Function |
+|---|---|
+| Brightness | Adjusts rendered image brightness |
+| Eco mode | Reduces the shared canvas update frequency |
+| Rotation | 0°, 90°, 180° or 270° |
+| Mirror display | Horizontally flips the image |
+| AutoCycle | Off, 30 seconds or 2 minutes |
+| Display scale | Adjusts rendered image size |
+| Display mode | Presentation-oriented view with screen wake-lock request where supported |
+
+## Offline use and privacy
+
+HoloDesk includes a web app manifest and service worker for caching core assets. After a successful initial online load and cache installation, supported bundled scenes can be used offline. Offline availability depends on browser storage and successful caching; live network features may be unavailable. Install or add to the home screen where supported by the browser.
+
+Preferences and supported gadget progress are stored locally in the browser. Clearing site data can erase them, and they are not automatically synchronized across devices. The Audio gadget offers a demo mode and optional microphone access; microphone use requires browser permission and a supported secure context. Live weather may require an internet connection.
+
+## Technical architecture
+
+```text
+HoloDesk/
+├── index.html          # Library, workspace and device settings
+├── app.js              # Navigation, rendering, AutoCycle and shared controls
+├── style.css           # Responsive visual styling
+├── manifest.json       # Web app metadata
+├── sw.js               # Offline asset cache
+├── preview.html        # Client-facing product preview
+├── gadgets/            # Individual gadget modules and bundled assets
+├── START_WINDOWS.bat   # Local Windows launcher
+└── README.md
+```
+
+Built with HTML, CSS and native JavaScript ES modules, using Canvas 2D, WebGL for selected Universe renderers, Web Audio and browser storage. The app uses hash-based gadget navigation and can be hosted on GitHub Pages without a backend build pipeline.
+
+## Release notes — v4.9.19
+
+- Replaced sequential intra-gadget AutoCycle traversal with one randomized scene per gadget visit.
+- Preserved the existing 12-gadget order and timing choices.
+- Added in-session consecutive-repeat prevention for multi-scene gadgets.
+- Updated the displayed version and service-worker cache version.
+
+## Limitations and compatibility
+
+Browser, mobile and physical display performance can vary. WebGL, audio permissions, wake lock, installation and offline behavior depend on browser support. Some visualizations are simplified models. Anatomy is intended for education, not diagnosis or treatment planning. The client preview and live deployment should be checked independently after publishing updates.
+
+## Credits and licensing
+
+Third-party components and assets retain their respective license terms. See `gadgets/KABADI-LICENSE.txt` for the black-hole renderer, `gadgets/ELLIS-LICENSE.txt` for the Ellis wormhole implementation, and `gadgets/tooth-license/ATTRIBUTION.md` and accompanying license files for tooth assets. Earth imagery uses bundled Natural Earth-derived geography. No new project-wide license is declared by this README.
+
+---
+
+**HoloDesk · Personal holographic-style display · v4.9.19**

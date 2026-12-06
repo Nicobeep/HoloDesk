@@ -88,3 +88,5 @@ body[data-gadget="6"] #workspace #screen canvas{position:absolute;max-width:none
 body.present[data-gadget="6"]{background:#000;overflow:hidden}
 body.present[data-gadget="6"] #workspace #screen{position:fixed!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;aspect-ratio:auto!important;z-index:1000;background:#000}
 body[data-gadget="6"] #workspace #exit{z-index:2}
+
+#home .homeheader{position:relative}#home .client-preview{display:inline-block;color:#78e8ca;text-decoration:none;border:1px solid #304047;border-radius:9px;padding:9px 12px;font-size:13px}#home .client-preview:hover,#home .client-preview:focus-visible{border-color:#78e8ca}@media(min-width:480px){#home .client-preview{position:absolute;right:0;bottom:0}}
